@@ -1,0 +1,21 @@
+# Python & venv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local secrets & API keys (NEVER commit)
+.env
+
+# Recorded audio, transcripts & session reports
+sessions/
+*.wav
+*.mp3
+*.mp4
+*.m4a
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
